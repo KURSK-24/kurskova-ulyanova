@@ -298,7 +298,17 @@ p{margin:0;text-wrap:pretty}
 .stage-card h3{font-family:var(--display);font-size:19px;font-weight:800}
 .stage-card ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:14.5px}
 
-.srv-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.strat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+@media(max-width:860px){.strat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.strat-grid{grid-template-columns:1fr}}
+.strat-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;display:flex;flex-direction:column;justify-content:space-between;gap:10px;transition:.2s transform,.2s border-color}
+.strat-card:hover{transform:translateY(-2px);border-color:var(--gold-soft)}
+.strat-tag{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--accent)}
+.strat-card h4{font-family:var(--display);font-size:14.5px;font-weight:800;line-height:1.3;margin-top:5px}
+.strat-card p{font-size:13.5px;color:var(--muted);line-height:1.45;margin-top:5px}
+.strat-foot{font-size:13px;font-weight:700;color:var(--ink)}
+
+.srv-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 @media(max-width:960px){.srv-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.srv-grid{grid-template-columns:1fr}}
 .srv{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:8px}
@@ -401,7 +411,7 @@ p{margin:0;text-wrap:pretty}
       <div class="hero-body">
         <div class="role-pill">Агентство и команда запусков · Контент, воронки и продажи</div>
         <h1>Контент, воронки и запуски для <em>экспертов</em> под ключ</h1>
-        <p class="hero-lead">Мы, Елена Курскова и Ольга Ульянова, помогаем экспертам продавать через блог. Разбираемся, за что клиенты готовы платить, собираем продукт и выстраиваем путь от первого ролика или поста до заявки и оплаты.</p>
+        <p class="hero-lead">Мы, Елена Курскова и Ольга Ульянова, помогаем экспертам и компаниям продавать через блог и воронки. Разбираем аналитику рынка, собираем продуктовую линейку, запускаем контент-завод (ролики, пробный режим Trial Reels, карусели, SEO-статьи, Telegram) и выстраиваем путь от первого касания до оплаты.</p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="https://t.me/ulyanovaprobiz" target="_blank" rel="noopener">Обсудить проект</a>
           <a class="btn btn-ghost-dark" href="#cases">Смотреть кейсы и цифры</a>
@@ -430,14 +440,14 @@ p{margin:0;text-wrap:pretty}
         <small>Входов в воронку с одного ролика и до 538 подписок с одного видео</small>
       </div>
       <div class="stat-box">
-        <b>1 000<span>+</span></b>
-        <small>Экспертов, которые стартовали с нуля с нашей поддержкой</small>
+        <b>50<span>+</span></b>
+        <small>Проектов и автоворонок за 1 год · более 1 000 экспертов стартовали с нашей поддержкой</small>
       </div>
     </div>
 
     <div class="niche-strip rv">
-      <b>Опыт в 12+ нишах:</b>
-      <span>Астрология</span> · <span>Психология</span> · <span>Нутрициология</span> · <span>Йога и практики</span> · <span>Бьюти и трихология</span> · <span>Онлайн-рекрутинг</span> · <span>Юриспруденция</span> · <span>Бухгалтерия</span> · <span>Нумерология</span> · <span>Наставничество</span> · <span>HoReCa</span> · <span>B2B / IT SaaS</span>
+      <b>Опыт в 14+ нишах:</b>
+      <span>Недвижимость</span> · <span>Красота и трихология</span> · <span>Коучинг</span> · <span>Астрология</span> · <span>Психология</span> · <span>Нутрициология</span> · <span>Йога и практики</span> · <span>Онлайн-рекрутинг</span> · <span>Юриспруденция</span> · <span>Бухгалтерия</span> · <span>Нумерология</span> · <span>Наставничество</span> · <span>HoReCa</span> · <span>B2B / IT SaaS</span>
     </div>
   </div>
 </header>
@@ -454,12 +464,12 @@ p{margin:0;text-wrap:pretty}
         <div class="banner-media"><img src="img/elena-suit.jpg" alt="Елена Курскова в чёрном костюме"></div>
         <div class="banner-body">
           <span class="banner-kicker">Елена Курскова</span>
-          <h3>Предприниматель, контент-маркетолог, продюсер</h3>
-          <p>Предприниматель с более чем 20-летним стажем, контент-маркетолог и продюсер. Помогает экспертам создавать продукты, проводить запуски и выстраивать систему продаж через блог на базе AI-контент-завода и интерактивных воронок. С её помощью с нуля стартовали больше 1 000 экспертов.</p>
+          <h3>Предприниматель, архитектор систем и команд</h3>
+          <p>Предприниматель с более чем 20-летним стажем, контент-маркетолог и продюсер. Более 50 проектов автоворонок за один год, а всего с её помощью с нуля стартовали свыше 1 000 экспертов. Строит архитектуру маркетинга, собирает отделы под задачи бизнеса, SEO-связки, лендинги, нейроконтент и интерактивные воронки.</p>
           <div class="banner-tags">
+            <span>50+ автоворонок за год</span>
+            <span>Архитектор систем и команд</span>
             <span>Запуски до 4,5 млн ₽</span>
-            <span>AI-контент-завод</span>
-            <span>Интерактивные воронки</span>
           </div>
         </div>
       </article>
@@ -676,8 +686,8 @@ p{margin:0;text-wrap:pretty}
     </div>
 
     <div style="margin-top:32px;margin-bottom:16px">
-      <div class="eyebrow">Запуски, Telegram и малые базы</div>
-      <h3 style="font-family:var(--display);font-size:clamp(20px,2.6vw,26px);margin-top:4px">Ещё 8 проектов с подтверждёнными продажами и заявками</h3>
+      <div class="eyebrow">Более 50 проектов и автоворонок за 1 год</div>
+      <h3 style="font-family:var(--display);font-size:clamp(20px,2.6vw,26px);margin-top:4px">Одни из свежих кейсов с подтверждёнными продажами и заявками</h3>
     </div>
 
     <div class="mini-grid">
@@ -805,6 +815,62 @@ p{margin:0;text-wrap:pretty}
         <span class="demo-link">Открыть страницу →</span>
       </a>
     </div>
+
+    <div style="margin-top:34px">
+      <div class="eyebrow">Стратегия за вечер на аналитике рынка и ресёрче</div>
+      <h3 style="font-family:var(--display);font-size:clamp(18px,2.4vw,24px);margin-top:4px">Живые стратегии, контент-планы с цифрами и продуктовые линейки по нишам</h3>
+      <p style="font-size:14.5px;color:var(--muted);max-width:74ch;margin-top:6px">Не общие презентации, а рабочие документы: аналитика конкурентов, расчёт контент-плана в цифрах, мини-продукты и дорожная карта воронки.</p>
+      <div class="strat-grid rv">
+        <a class="strat-card" href="https://kursk-24.github.io/krasota-strategiya/" target="_blank" rel="noopener">
+          <div>
+            <span class="strat-tag">Красота и маркетплейс</span>
+            <h4>Стратегия «Красота Маркет»</h4>
+            <p>Маркетинг и контент-завод для бьюти-бренда: позиционирование, рубрикатор и связка с продажами.</p>
+          </div>
+          <span class="strat-foot">Открыть стратегию →</span>
+        </a>
+        <a class="strat-card" href="https://kursk-24.github.io/gribova-strategiya/" target="_blank" rel="noopener">
+          <div>
+            <span class="strat-tag">Красота и трихология</span>
+            <h4>Стратегия Арины Грибовой</h4>
+            <p>Контент-завод на нейронках: до 8 единиц контента в день, нейроролики и два интерактивных теста.</p>
+          </div>
+          <span class="strat-foot">Открыть стратегию →</span>
+        </a>
+        <a class="strat-card" href="https://kursk-24.github.io/kochkin-strategiya/" target="_blank" rel="noopener">
+          <div>
+            <span class="strat-tag">Коучинг и обучение</span>
+            <h4>«Завод горящих глаз» (Павел Кочкин)</h4>
+            <p>Вход в воронку из Reels: сегментация аудитории, смысловая лестница и переход к обучению.</p>
+          </div>
+          <span class="strat-foot">Открыть стратегию →</span>
+        </a>
+        <a class="strat-card" href="https://kursk-24.github.io/hutorok-strategiya/" target="_blank" rel="noopener">
+          <div>
+            <span class="strat-tag">HoReCa + онлайн-продукт</span>
+            <h4>Кафе «Хуторок» и Оксана Штейнборн</h4>
+            <p>Стратегия в два шага: привлечение трафика в офлайн-кафе и масштабирование в онлайн-продукт.</p>
+          </div>
+          <span class="strat-foot">Открыть стратегию →</span>
+        </a>
+        <a class="strat-card" href="https://kursk-24.github.io/taropsihologiya-kp/" target="_blank" rel="noopener">
+          <div>
+            <span class="strat-tag">Онлайн-школа и психология</span>
+            <h4>Стратегия для Таропсихологии</h4>
+            <p>Разбивка по продуктовой линейке, точкам входа, прогревам и экономике воронки.</p>
+          </div>
+          <span class="strat-foot">Открыть стратегию →</span>
+        </a>
+        <div class="strat-card">
+          <div>
+            <span class="strat-tag">Недвижимость и риелторы</span>
+            <h4>4-уровневая стратегия для риелтора</h4>
+            <p>Разработана под недвижимость бизнес-класса: ресёрч спроса, 8-недельный прототип, контент-план и линейка услуг.</p>
+          </div>
+          <span class="strat-foot" style="color:var(--muted)">Собрано для клиента · внутренняя документация</span>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -818,48 +884,58 @@ p{margin:0;text-wrap:pretty}
 
     <div class="stages-two rv">
       <article class="stage-card">
-        <span class="stage-pill">Шаг 1 · С этого начинаем</span>
-        <h3>Аудит воронки и стратегия роста</h3>
-        <p style="font-size:14.5px;color:var(--muted)">Разбираем проект, продукты, конкурентов и находим, на каком шаге вы теряете заявки прямо сейчас.</p>
+        <span class="stage-pill">Шаг 1 · Стратегия за вечер</span>
+        <h3>Аналитика рынка, продукт и дорожная карта</h3>
+        <p style="font-size:14.5px;color:var(--muted)">Разбираем проект, конкурентов и спрос: собираем стратегию, где сразу понятны цифры, линейка продуктов и шаги внедрения.</p>
         <ul>
           <li>Анализ целевой аудитории, смыслов и аномалий у конкурентов в нише</li>
-          <li>Карта воронки от первого касания (Reels / TG) до оплаты</li>
-          <li>Дорожная карта по шагам и прототип первого интерактивного лид-магнита</li>
+          <li>Контент-план с цифрами, линейка мини-продуктов и флагманов</li>
+          <li>Карта воронки и прототип первого интерактивного лид-магнита</li>
         </ul>
       </article>
 
       <article class="stage-card dark">
-        <span class="stage-pill">Шаг 2 · Основной формат</span>
-        <h3>Контент-система, ролики и воронки под ключ</h3>
-        <p style="font-size:14.5px">Заходим командой в маркетинг проекта: делаем контент, собираем ботов и докручиваем конверсию по цифрам.</p>
+        <span class="stage-pill">Шаг 2 · Под ключ или сборка отдела</span>
+        <h3>Архитектор систем, контент-завод и команда</h3>
+        <p style="font-size:14.5px">Заходим как архитекторы и практики: запускаем контент на всех площадках или собираем команду и отдел маркетинга под задачи вашего бизнеса.</p>
         <ul>
-          <li>Регулярный контент на 2-4 площадки: короткие видео (в т.ч. без лица), карусели и посты в Telegram</li>
-          <li>Сборка интерактивных тестов/калькуляторов, чат-ботов (BotHelp / ChatPlace) и приёма оплат</li>
-          <li>Еженедельные замеры по Метрике и корректировка связок по фактическим конверсиям</li>
+          <li>Упаковка и переупаковка Telegram, связка IG, TG, YouTube, Threads и VK с автопостингом</li>
+          <li>Нейроконтент-мейкинг, «ленивые ролики», карусели, работа с пробным режимом (Trial Reels) и SEO-статьи</li>
+          <li>Лендинги под ключ, тесты/калькуляторы, боты (BotHelp / ChatPlace), приём оплат и отчёты по Метрике</li>
         </ul>
       </article>
     </div>
 
     <div class="srv-grid rv">
       <article class="srv">
-        <div class="srv-why">Чтобы соцсети приводили лиды</div>
-        <h3>Контент и короткие ролики</h3>
-        <p>Анализ тем конкурентов, сценарии и монтаж Reels / Shorts (в т.ч. без лица), карусели и Telegram-прогревы с кодовыми словами.</p>
+        <div class="srv-why">Чтобы работало без хаоса</div>
+        <h3>Архитектор систем и сборка команды</h3>
+        <p>Проектируем систему маркетинга, подбираем сценаристов, монтажёров и нейроконтент-мейкеров под задачи бизнеса и налаживаем приёмку.</p>
+      </article>
+      <article class="srv">
+        <div class="srv-why">Чтобы ролики давали дешёвый охват</div>
+        <h3>Нейроконтент, ленивые ролики и Trial Reels</h3>
+        <p>Серийные ролики без съёмочных дней, карусели и тестирование хуков в пробном режиме (Trial Reels) на холодную аудиторию + автопостинг.</p>
+      </article>
+      <article class="srv">
+        <div class="srv-why">Чтобы блог выглядел дорого</div>
+        <h3>Переупаковка TG и связка всех соцсетей</h3>
+        <p>Приводим к единому смыслу Telegram-канал, шапки, хайлайты и связываем все площадки в единую воронку переливов.</p>
+      </article>
+      <article class="srv">
+        <div class="srv-why">Чтобы шел поисковый трафик</div>
+        <h3>SEO-оптимизация и раскрутка статьями</h3>
+        <p>Пишем и оптимизируем статьи под поиск (Яндекс, Дзен, медиа) с органическим переводом читателей в вашего бота или квиз.</p>
       </article>
       <article class="srv">
         <div class="srv-why">Чтобы трафик не сливался</div>
-        <h3>Лид-магнит и чат-бот</h3>
-        <p>Интерактивный тест или калькулятор под вашу услугу + настройка автоворонки с проверкой подписки и дожимом.</p>
+        <h3>Лендинги, лид-магниты и чат-боты</h3>
+        <p>Собираем продающие лендинги и продвижение, интерактивные тесты и калькуляторы + настройка BotHelp, ChatPlace и Продамуса.</p>
       </article>
       <article class="srv">
-        <div class="srv-why">Чтобы охваты доходили до кассы</div>
-        <h3>Упаковка продукта и лендинг</h3>
-        <p>Линейка от мини-продукта до флагмана, продающая страница, подключение Продамуса и сквозная аналитика в Метрике.</p>
-      </article>
-      <article class="srv">
-        <div class="srv-why">Чтобы запустить продажи быстро</div>
-        <h3>Запуск или клуб под ключ</h3>
-        <p>Подготовка вебинарной воронки, автоворонки через бесплатный материал или закрытого клуба по подписке.</p>
+        <div class="srv-why">Чтобы быстро запустить продажи</div>
+        <h3>Продуктовая линейка, запуск или клуб</h3>
+        <p>От мини-продукта до флагмана: вебинарная автоворонка, прогрев, дожим в переписке и закрытый клуб по подписке.</p>
       </article>
     </div>
 
