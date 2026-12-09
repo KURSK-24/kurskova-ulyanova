@@ -182,7 +182,7 @@ p{margin:0;text-wrap:pretty}
 .video-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .vlink{
   display:inline-flex;align-items:center;gap:6px;text-decoration:none;
-  background:rgba(255,255,255,.07);border:1px solid var(--dark-line);color:#FAF6EC;
+  background:var(--dark);border:1px solid var(--dark-line);color:#FAF6EC;
   padding:10px 16px;border-radius:12px;font-size:13.5px;font-weight:700;transition:border-color .2s,transform .2s;
 }
 .vlink:hover{border-color:var(--gold-soft);transform:translateY(-1px)}
@@ -220,14 +220,14 @@ p{margin:0;text-wrap:pretty}
 .rep-screen img{width:100%;aspect-ratio:4/3;object-fit:contain;display:block;border-radius:8px}
 
 /* Varied editorial blocks (breaking box-grid monotony) */
-.link-ledger{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;border-top:2px solid var(--ink)}
+.link-ledger{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;border-top:1px solid var(--dark-line)}
 @media(max-width:760px){.link-ledger{grid-template-columns:1fr}}
-.ll-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:15px 4px;border-bottom:1px solid var(--line);text-decoration:none;transition:padding-left .18s}
+.ll-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:15px 4px;border-bottom:1px solid var(--dark-line);text-decoration:none;transition:padding-left .18s}
 .ll-row:hover{padding-left:8px}
-.ll-niche{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--accent);display:block;margin-bottom:3px}
-.ll-row b{font-family:var(--display);font-size:14px;font-weight:700;color:var(--ink);display:block}
-.ll-row small{font-size:12.5px;color:var(--muted);display:block;margin-top:2px}
-.ll-arr{font-size:18px;color:var(--accent);flex-shrink:0}
+.ll-niche{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--gold-soft);display:block;margin-bottom:3px}
+.ll-row b{font-family:var(--display);font-size:14px;font-weight:700;color:#FAF6EC;display:block}
+.ll-row small{font-size:12.5px;color:var(--dark-muted);display:block;margin-top:2px}
+.ll-arr{font-size:18px;color:var(--gold-soft);flex-shrink:0}
 
 .strat-stage{display:grid;grid-template-columns:1.15fr .85fr;gap:20px;margin-top:16px;align-items:stretch}
 @media(max-width:860px){.strat-stage{grid-template-columns:1fr}}
@@ -476,10 +476,10 @@ p{margin:0;text-wrap:pretty}
     <a class="brand" href="#top"><i></i><span>Курскова &amp; Ульянова</span></a>
     <div class="nav-links">
       <a href="#team">О нас</a>
-      <a href="#video-work">Видео и упаковка</a>
-      <a href="#cases">Кейсы и цифры</a>
-      <a href="#demos">Лид-магниты</a>
-      <a href="#formats">Форматы работы</a>
+      <a href="#system">Система и контент</a>
+      <a href="#vibecoding">Вайбкодинг</a>
+      <a href="#cases">Кейсы и деньги</a>
+      <a href="#formats">Форматы и границы</a>
       <a href="#contact">Обсудить проект</a>
     </div>
     <button class="btn-print" type="button" onclick="window.print()" title="Сохранить как PDF">
@@ -595,14 +595,72 @@ p{margin:0;text-wrap:pretty}
   </div>
 </section>
 
-<section class="sec sec-dark" id="video-work">
+
+<section class="sec sec-alt" id="system">
   <div class="wrap">
     <div class="sec-head">
-      <div class="eyebrow">Как выглядит наша работа</div>
-      <h2>Короткие ролики, упаковка продуктов и разборы в действии</h2>
-      <p>Подбираем темы на основе анализа конкурентов, пишем сценарии (включая ролики без лица), упаковываем мини-продукты и заранее продумываем путь человека по кодовому слову.</p>
+      <div class="eyebrow">Логика работы · От анализа к производству контента</div>
+      <h2>Этапы 1-2: от аналитики проекта до контента в Instagram, Telegram, YouTube и Дзен</h2>
+      <p>Не начинаем с разрозненных роликов. Сначала стратсессия, аудит и ресёрч рынка, затем продуктовая линейка, переупаковка соцсетей и системный выпуск всех форматов контента.</p>
     </div>
 
+    <div style="margin-bottom:14px">
+      <div class="eyebrow">Шаг 1 · Стратсессия, аудит и стратегия за вечер (переключите нишу или откройте)</div>
+    </div>
+    <div class
+
+    <div style="margin-top:42px;margin-bottom:12px">
+      <div class="eyebrow">Шаг 2 · Продуктовая линейка, переупаковка соцсетей, SEO, таргет и все форматы контента</div>
+    </div>
+    <div class="ledger-grid rv">
+      <div class="ledger-item">
+        <div class="ledger-num">01</div>
+        <div>
+          <h3>Стратсессия и сборка контент-команды</h3>
+          <p>Аудит, архитектура маркетинга, подбор сценаристов, монтажёров и нейроконтент-мейкеров под проект. Отдел продаж, CRM и скрипты не настраиваем.</p>
+        </div>
+      </div>
+      <div class="ledger-item">
+        <div class="ledger-num">02</div>
+        <div>
+          <h3>Нейроконтент, ленивые ролики и Trial Reels</h3>
+          <p>Серийные ролики без съёмочных дней, карусели и тестирование хуков в пробном режиме (Trial Reels) на холодную аудиторию + автопостинг.</p>
+        </div>
+      </div>
+      <div class="ledger-item">
+        <div class="ledger-num">03</div>
+        <div>
+          <h3>Связка с таргетом и посевами под бюджет</h3>
+          <p>Сами таргет руками не крутим, но работаем с нашими проверенными таргетологами под бюджет клиента: Telegram Ads, посевы (TGStat), Яндекс Директ и ВК.</p>
+        </div>
+      </div>
+      <div class="ledger-item">
+        <div class="ledger-num">04</div>
+        <div>
+          <h3>Переупаковка TG, SEO-статьи и связка соцсетей</h3>
+          <p>Приводим к единому смыслу Telegram-канал, пишем SEO-статьи под Яндекс и Дзен и связываем все площадки в одну воронку.</p>
+        </div>
+      </div>
+      <div class="ledger-item">
+        <div class="ledger-num">05</div>
+        <div>
+          <h3>Веб-кодинг: лендинги, меню и лид-магниты</h3>
+          <p>Пишем код и верстаем без проблем: лендинги, интерактивные меню, тесты и калькуляторы + BotHelp, ChatPlace и Продамус.</p>
+        </div>
+      </div>
+      <div class="ledger-item">
+        <div class="ledger-num">06</div>
+        <div>
+          <h3>Продуктовая линейка, запуск или клуб</h3>
+          <p>От мини-продукта до флагмана: вебинарная автоворонка, прогрев, дожим в переписке и закрытый клуб по подписке.</p>
+        </div>
+      </div>
+    </div>
+
+    
+    <div style="margin-top:34px;margin-bottom:14px">
+      <div class="eyebrow">Примеры форматов контента: динамичные Reels, Faceless / Trial Reels и карусели</div>
+    </div>
     <div class="vid-grid rv">
       <div class="vid-card">
         <video src="img/reel-sreda.mp4" controls muted playsinline preload="metadata"></video>
@@ -628,7 +686,18 @@ p{margin:0;text-wrap:pretty}
       <a class="vlink" href="https://t.me/oohmy_marketing/264" target="_blank" rel="noopener">Разбор механики: 80 входов в бот за 1 день →</a>
     </div>
 
-    <div class="prod-wrap rv">
+    
+  </div>
+</section>
+
+<section class="sec sec-dark" id="vibecoding">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Этап 3 · Вайбкодинг (веб-кодинг) и воронки без программистов</div>
+      <h2>Лендинги, интерактивные тесты, калькуляторы и меню</h2>
+      <p>Делаем не просто шаблонные лид-магниты в PDF, а красивые стартовые страницы и интерактивную механику внутри с передачей каждого шага в чат-бот, Продамус и Яндекс Метрику.</p>
+    </div>
+    <div class="prod-wrap rv" style="margin-top:0">
       <div class="eyebrow">Красивые стартовые экраны, веб-кодинг и механика внутри (можно открыть и потыкать)</div>
       <div class="prod-grid">
         <article class="icard">
@@ -695,14 +764,72 @@ p{margin:0;text-wrap:pretty}
         </article>
       </div>
     </div>
+
+    
+    <div style="margin-top:32px;margin-bottom:10px">
+      <div class="eyebrow">Ещё 4 отраслевых интерактива (открываются по клику)</div>
+    </div>
+    <div class="link-ledger rv">
+      <a class="ll-row" href="https://kursk-24.github.io/diagnostika-krug/" target="_blank" rel="noopener">
+        <div><span class="ll-niche">Маркетинг</span><b>Диагностика системы продаж «Круг»</b><small>31 вопрос по 8 блокам проекта с картой слабых мест воронки</small></div>
+        <span class="ll-arr">↗</span>
+      </a>
+      <a class="ll-row" href="https://kursk-24.github.io/sila-voli-test/" target="_blank" rel="noopener">
+        <div><span class="ll-niche">Саморазвитие</span><b>Тест «Сила воли и цели»</b><small>Воронка для привлечения и прогрева аудитории в Telegram-канал</small></div>
+        <span class="ll-arr">↗</span>
+      </a>
+      <a class="ll-row" href="https://kursk-24.github.io/test-zhelezo/" target="_blank" rel="noopener">
+        <div><span class="ll-niche">Нутрициология</span><b>Экспресс-тест по симптомам</b><small>Персональная расшифровка и перевод на мини-продукт эксперта</small></div>
+        <span class="ll-arr">↗</span>
+      </a>
+      <a class="ll-row" href="https://kursk-24.github.io/vahta-podmoskovie/" target="_blank" rel="noopener">
+        <div><span class="ll-niche">Рекрутинг / HR</span><b>Калькулятор дохода для найма</b><small>Показывает кандидату расчёт выплат и ведёт сразу в отклик</small></div>
+        <span class="ll-arr">↗</span>
+      </a>
+    </div>
+
   </div>
 </section>
 
-<section class="sec" id="cases">
+<section class="sec" id="reports">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Этап 4 · Прозрачная отчётность для клиента</div>
+      <h2>Какие отчёты SMM и маркетолога мы сдаём каждый месяц</h2>
+      <p>Связываем контент, заявки и кассу: вы видите ER, медиану просмотров, цену клиента, ROMI и причины отказов по каждому каналу.</p>
+    </div>
+    <div class="rep-wrap rv" style="margin-top:0">
+      <div class="eyebrow">Примеры форматов отчётов для руководителя и клиента (заполняем под ваш проект)</div>
+      <div class="rep-stage" id="rep-stage">
+        <div class="rep-info">
+          <div class="rep-tabs" role="tablist">
+            <button type="button" class="rep-tab on" data-img="img/report-smm.png" data-title="Отчёт SMM-специалиста (формат)" data-desc="Полная картина по контенту и вовлечению за месяц: какие форматы дают подписчиков и во сколько обходится заявка." data-b1="Подписчики, чистый прирост, охват и ER%" data-b2="Медиана просмотров по Reels, каруселям и постам" data-b3="Посевы у блогеров, цена заявки и цена записи" data-cap="Образец отчёта SMM-специалиста">Отчёт SMM</button>
+            <button type="button" class="rep-tab" data-img="img/report-marketolog-1.png" data-title="Отчёт маркетолога · Деньги и ROMI" data-desc="Финансовая панель для собственника: связь рекламного бюджета с выручкой и допустимая стоимость привлечения клиента." data-b1="План/факт по заявкам, новым клиентам и выручке" data-b2="ROMI, ДРР, средний чек и доля повторных покупок" data-b3="Порог окупаемости: сколько можно платить за клиента" data-cap="Образец отчёта маркетолога (финансы и ROMI)">Маркетолог · Деньги</button>
+            <button type="button" class="rep-tab" data-img="img/report-marketolog-2.png" data-title="Отчёт маркетолога · Каналы и воронка" data-desc="Сравнение всех источников трафика и разбор потерь на каждом шаге: от заявки и созвона до оплаты и отказов." data-b1="Заявки, оплаты, выручка и ROMI по каждому каналу (Reels, TG, VK, Директ)" data-b2="Конверсия воронки: заявка → созвон → оплата" data-b3="Разбор причин отказов («почему не купили»)" data-cap="Образец отчёта маркетолога (каналы и причины отказов)">Маркетолог · Каналы</button>
+          </div>
+          <h3 id="rp-title">Отчёт SMM-специалиста (формат)</h3>
+          <p id="rp-desc">Полная картина по контенту и вовлечению за месяц: какие форматы дают подписчиков и во сколько обходится заявка.</p>
+          <ul class="rep-bullets" id="rp-bullets">
+            <li>Подписчики, чистый прирост, охват и ER%</li>
+            <li>Медиана просмотров по Reels, каруселям и постам</li>
+            <li>Посевы у блогеров, цена заявки и цена записи</li>
+          </ul>
+          <button type="button" class="btn btn-primary" id="rp-zoom">Открыть таблицу крупно ↗</button>
+        </div>
+        <div class="rep-screen shot" id="rp-shot" data-cap="Образец отчёта SMM-специалиста">
+          <img id="rp-img" src="img/report-smm.png" alt="Образец формата отчёта SMM и маркетолога">
+        </div>
+      </div>
+    </div>
+
+    
+  </div>
+</section>
+<section class="sec sec-alt" id="cases">
   <div class="wrap">
     <div class="sec-head">
       <div class="eyebrow">Проекты в цифрах и конверсиях</div>
-      <h2>Что получилось у наших клиентов</h2>
+      <h2>Результат у клиентов: сколько это приносит денег, подписчиков и заявок</h2>
       <p>Считаем не только охваты, а весь путь до заявки, оплаты и процента конверсии на каждом шаге.</p>
     </div>
 
@@ -921,97 +1048,14 @@ p{margin:0;text-wrap:pretty}
   </div>
 </section>
 
-<section class="sec sec-alt" id="demos">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="eyebrow">Интерактивный лид-магнит под ваш продукт</div>
-      <h2>Живые тесты и калькуляторы, которые можно потыкать сейчас</h2>
-      <p>Человек отвечает на несколько вопросов или вводит данные и сразу получает персональный результат. Подбираем механику под ваш проект и продумываем шаг к заявке или оплате.</p>
-    </div>
-
-    <div class="link-ledger rv">
-      <a class="ll-row" href="https://kursk-24.github.io/diagnostika-krug/" target="_blank" rel="noopener">
-        <div><span class="ll-niche">Маркетинг</span><b>Диагностика системы продаж «Круг»</b><small>31 вопрос по 8 блокам проекта с картой слабых мест воронки</small></div>
-        <span class="ll-arr">↗</span>
-      </a>
-      <a class="ll-row" href="https://kursk-24.github.io/inna-ne-pishet-pervym/" target="_blank" rel="noopener">
-        <div><span class="ll-niche">Психология</span><b>Тест-воронка с оплатой в клуб</b><small>Интерактивный разбор + таймер цены + оплата в Продамусе</small></div>
-        <span class="ll-arr">↗</span>
-      </a>
-      <a class="ll-row" href="https://kursk-24.github.io/sila-voli-test/" target="_blank" rel="noopener">
-        <div><span class="ll-niche">Саморазвитие</span><b>Тест «Сила воли и цели»</b><small>Воронка для привлечения и прогрева аудитории в Telegram-канал</small></div>
-        <span class="ll-arr">↗</span>
-      </a>
-      <a class="ll-row" href="https://kursk-24.github.io/test-zhelezo/" target="_blank" rel="noopener">
-        <div><span class="ll-niche">Нутрициология</span><b>Экспресс-тест по симптомам</b><small>Персональная расшифровка и перевод на мини-продукт эксперта</small></div>
-        <span class="ll-arr">↗</span>
-      </a>
-      <a class="ll-row" href="https://kursk-24.github.io/vahta-podmoskovie/" target="_blank" rel="noopener">
-        <div><span class="ll-niche">Рекрутинг / HR</span><b>Калькулятор дохода для найма</b><small>Показывает кандидату расчёт выплат и ведёт сразу в отклик</small></div>
-        <span class="ll-arr">↗</span>
-      </a>
-      <a class="ll-row" href="https://kursk-24.github.io/gribova-strategiya/" target="_blank" rel="noopener">
-        <div><span class="ll-niche">Бьюти и обучение</span><b>Стратегия трихолога + 2 лид-магнита</b><small>Разбор трафика, 8 ед. контента в день и два теста под сегменты</small></div>
-        <span class="ll-arr">↗</span>
-      </a>
-    </div>
-
-    <div style="margin-top:40px">
-      <div class="eyebrow">Стратегия за вечер на аналитике рынка и ресёрче</div>
-      <h3 style="font-family:var(--display);font-size:clamp(18px,2.4vw,24px);margin-top:4px">Интерактивная витрина стратегий: переключите нишу или откройте страницу</h3>
-      <p style="font-size:14.5px;color:var(--muted);max-width:74ch;margin-top:6px">Не общие презентации, а рабочие документы: аналитика конкурентов, расчёт контент-плана в цифрах, мини-продукты и дорожная карта воронки. Выберите проект справа, чтобы посмотреть стартовый экран.</p>
-      <div class="strat-stage rv" id="strat-stage">
-        <div class="strat-preview">
-          <div>
-            <div class="strat-browser-bar"><i></i><i></i><i></i><span style="margin-left:6px" id="sp-url">kursk-24.github.io/krasota-strategiya/</span></div>
-            <div class="strat-preview-img"><img id="sp-img" src="img/strat-krasota.jpg" alt="Стартовый экран стратегии Красота Маркет"></div>
-          </div>
-          <div class="strat-preview-body">
-            <span class="strat-preview-tag" id="sp-tag">Красота и маркетплейс</span>
-            <h4 id="sp-title">Стратегия «Красота Маркет»</h4>
-            <p id="sp-desc">Маркетинг и контент-завод для бьюти-бренда: позиционирование, рубрикатор и связка с продажами.</p>
-            <a class="btn btn-primary" id="sp-link" href="https://kursk-24.github.io/krasota-strategiya/" target="_blank" rel="noopener">Открыть живую стратегию →</a>
-          </div>
-        </div>
-        <div class="strat-list" role="tablist" aria-label="Выбор стратегии">
-          <div class="strat-item on" data-url="https://kursk-24.github.io/krasota-strategiya/" data-host="kursk-24.github.io/krasota-strategiya/" data-img="img/strat-krasota.jpg" data-tag="Красота и маркетплейс" data-title="Стратегия «Красота Маркет»" data-desc="Маркетинг и контент-завод для бьюти-бренда: позиционирование, рубрикатор и связка с продажами.">
-            <em>01</em><div><b>Стратегия «Красота Маркет»</b><span>Красота и маркетплейс</span></div>
-            <a class="strat-ext" href="https://kursk-24.github.io/krasota-strategiya/" target="_blank" rel="noopener" title="Открыть">↗</a>
-          </div>
-          <div class="strat-item" data-url="https://kursk-24.github.io/gribova-strategiya/" data-host="kursk-24.github.io/gribova-strategiya/" data-img="img/strat-gribova.jpg" data-tag="Красота и трихология" data-title="Стратегия Арины Грибовой" data-desc="Контент-завод на нейронках: до 8 единиц контента в день, нейроролики и два интерактивных теста.">
-            <em>02</em><div><b>Стратегия Арины Грибовой</b><span>Красота и трихология</span></div>
-            <a class="strat-ext" href="https://kursk-24.github.io/gribova-strategiya/" target="_blank" rel="noopener" title="Открыть">↗</a>
-          </div>
-          <div class="strat-item" data-url="https://kursk-24.github.io/kochkin-strategiya/" data-host="kursk-24.github.io/kochkin-strategiya/" data-img="img/strat-kochkin.jpg" data-tag="Коучинг и обучение" data-title="«Завод горящих глаз» (Павел Кочкин)" data-desc="Вход в воронку из Reels: сегментация аудитории, смысловая лестница и переход к обучению.">
-            <em>03</em><div><b>«Завод горящих глаз» (Павел Кочкин)</b><span>Коучинг и обучение</span></div>
-            <a class="strat-ext" href="https://kursk-24.github.io/kochkin-strategiya/" target="_blank" rel="noopener" title="Открыть">↗</a>
-          </div>
-          <div class="strat-item" data-url="https://kursk-24.github.io/hutorok-strategiya/" data-host="kursk-24.github.io/hutorok-strategiya/" data-img="img/strat-hutorok.jpg" data-tag="HoReCa + онлайн-продукт" data-title="Кафе «Хуторок» и Оксана Штейнборн" data-desc="Стратегия в два шага: привлечение трафика в офлайн-кафе и масштабирование в онлайн-продукт.">
-            <em>04</em><div><b>Кафе «Хуторок» и Оксана Штейнборн</b><span>HoReCa + онлайн-продукт</span></div>
-            <a class="strat-ext" href="https://kursk-24.github.io/hutorok-strategiya/" target="_blank" rel="noopener" title="Открыть">↗</a>
-          </div>
-          <div class="strat-item" data-url="https://kursk-24.github.io/taropsihologiya-kp/" data-host="kursk-24.github.io/taropsihologiya-kp/" data-img="img/strat-taro.jpg" data-tag="Онлайн-школа и психология" data-title="Елизавета · Таропсихология" data-desc="Готовая стратегия и коммерческое предложение с разбивкой по продуктовой линейке, точкам входа, прогревам и экономике воронки.">
-            <em>05</em><div><b>Елизавета · Таропсихология</b><span>Онлайн-школа и психология</span></div>
-            <a class="strat-ext" href="https://kursk-24.github.io/taropsihologiya-kp/" target="_blank" rel="noopener" title="Открыть">↗</a>
-          </div>
-          <div class="strat-item" data-url="nedvizhimost-strategiya.html" data-host="kurskova-ulyanova/nedvizhimost-strategiya.html" data-img="img/strat-nedvizh.jpg" data-tag="Недвижимость и риелторы" data-title="4-уровневая стратегия для риелтора" data-desc="Разработана под недвижимость бизнес-класса: ресёрч спроса, 8-недельный прототип, контент-план и линейка услуг.">
-            <em>06</em><div><b>4-уровневая стратегия для риелтора</b><span>Недвижимость и риелторы</span></div>
-            <a class="strat-ext" href="nedvizhimost-strategiya.html" target="_blank" rel="noopener" title="Открыть">↗</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
 
 <section class="sec" id="formats">
   <div class="wrap">
     <div class="sec-head">
-      <div class="eyebrow">От разбора до системы</div>
-      <h2>Как мы работаем и какие задачи забираем под ключ</h2>
-      <p>Сначала стратегия и аудит потерь, затем внедрение руками нашей команды и AI-системы. Можно подключиться на всю связку или начать с одной задачи.</p>
+      <div class="eyebrow">Форматы сотрудничества и границы</div>
+      <h2>С чего начинаем и что забираем под ключ</h2>
+      <p>Можно стартовать со стратсессии с аудитом или сразу зайти в комплексное ведение и сборку команды контент-завода.</p>
     </div>
-
     <div class="stages-two rv">
       <article class="stage-card">
         <span class="stage-pill">Шаг 1 · Стратсессия и аудит</span>
@@ -1036,75 +1080,7 @@ p{margin:0;text-wrap:pretty}
       </article>
     </div>
 
-    <div class="ledger-grid rv">
-      <div class="ledger-item">
-        <div class="ledger-num">01</div>
-        <div>
-          <h3>Стратсессия и сборка контент-команды</h3>
-          <p>Аудит, архитектура маркетинга, подбор сценаристов, монтажёров и нейроконтент-мейкеров под проект. Отдел продаж, CRM и скрипты не настраиваем.</p>
-        </div>
-      </div>
-      <div class="ledger-item">
-        <div class="ledger-num">02</div>
-        <div>
-          <h3>Нейроконтент, ленивые ролики и Trial Reels</h3>
-          <p>Серийные ролики без съёмочных дней, карусели и тестирование хуков в пробном режиме (Trial Reels) на холодную аудиторию + автопостинг.</p>
-        </div>
-      </div>
-      <div class="ledger-item">
-        <div class="ledger-num">03</div>
-        <div>
-          <h3>Связка с таргетом и посевами под бюджет</h3>
-          <p>Сами таргет руками не крутим, но работаем с нашими проверенными таргетологами под бюджет клиента: Telegram Ads, посевы (TGStat), Яндекс Директ и ВК.</p>
-        </div>
-      </div>
-      <div class="ledger-item">
-        <div class="ledger-num">04</div>
-        <div>
-          <h3>Переупаковка TG, SEO-статьи и связка соцсетей</h3>
-          <p>Приводим к единому смыслу Telegram-канал, пишем SEO-статьи под Яндекс и Дзен и связываем все площадки в одну воронку.</p>
-        </div>
-      </div>
-      <div class="ledger-item">
-        <div class="ledger-num">05</div>
-        <div>
-          <h3>Веб-кодинг: лендинги, меню и лид-магниты</h3>
-          <p>Пишем код и верстаем без проблем: лендинги, интерактивные меню, тесты и калькуляторы + BotHelp, ChatPlace и Продамус.</p>
-        </div>
-      </div>
-      <div class="ledger-item">
-        <div class="ledger-num">06</div>
-        <div>
-          <h3>Продуктовая линейка, запуск или клуб</h3>
-          <p>От мини-продукта до флагмана: вебинарная автоворонка, прогрев, дожим в переписке и закрытый клуб по подписке.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="rep-wrap rv">
-      <div class="eyebrow">Примеры форматов отчётов для руководителя и клиента (заполняем под ваш проект)</div>
-      <div class="rep-stage" id="rep-stage">
-        <div class="rep-info">
-          <div class="rep-tabs" role="tablist">
-            <button type="button" class="rep-tab on" data-img="img/report-smm.png" data-title="Отчёт SMM-специалиста (формат)" data-desc="Полная картина по контенту и вовлечению за месяц: какие форматы дают подписчиков и во сколько обходится заявка." data-b1="Подписчики, чистый прирост, охват и ER%" data-b2="Медиана просмотров по Reels, каруселям и постам" data-b3="Посевы у блогеров, цена заявки и цена записи" data-cap="Образец отчёта SMM-специалиста">Отчёт SMM</button>
-            <button type="button" class="rep-tab" data-img="img/report-marketolog-1.png" data-title="Отчёт маркетолога · Деньги и ROMI" data-desc="Финансовая панель для собственника: связь рекламного бюджета с выручкой и допустимая стоимость привлечения клиента." data-b1="План/факт по заявкам, новым клиентам и выручке" data-b2="ROMI, ДРР, средний чек и доля повторных покупок" data-b3="Порог окупаемости: сколько можно платить за клиента" data-cap="Образец отчёта маркетолога (финансы и ROMI)">Маркетолог · Деньги</button>
-            <button type="button" class="rep-tab" data-img="img/report-marketolog-2.png" data-title="Отчёт маркетолога · Каналы и воронка" data-desc="Сравнение всех источников трафика и разбор потерь на каждом шаге: от заявки и созвона до оплаты и отказов." data-b1="Заявки, оплаты, выручка и ROMI по каждому каналу (Reels, TG, VK, Директ)" data-b2="Конверсия воронки: заявка → созвон → оплата" data-b3="Разбор причин отказов («почему не купили»)" data-cap="Образец отчёта маркетолога (каналы и причины отказов)">Маркетолог · Каналы</button>
-          </div>
-          <h3 id="rp-title">Отчёт SMM-специалиста (формат)</h3>
-          <p id="rp-desc">Полная картина по контенту и вовлечению за месяц: какие форматы дают подписчиков и во сколько обходится заявка.</p>
-          <ul class="rep-bullets" id="rp-bullets">
-            <li>Подписчики, чистый прирост, охват и ER%</li>
-            <li>Медиана просмотров по Reels, каруселям и постам</li>
-            <li>Посевы у блогеров, цена заявки и цена записи</li>
-          </ul>
-          <button type="button" class="btn btn-primary" id="rp-zoom">Открыть таблицу крупно ↗</button>
-        </div>
-        <div class="rep-screen shot" id="rp-shot" data-cap="Образец отчёта SMM-специалиста">
-          <img id="rp-img" src="img/report-smm.png" alt="Образец формата отчёта SMM и маркетолога">
-        </div>
-      </div>
-    </div>
-
+    
     <div class="manifest-split rv">
       <div class="manifest-do">
         <h3>Принципы нашей работы</h3>
@@ -1126,9 +1102,9 @@ p{margin:0;text-wrap:pretty}
         </div>
       </div>
     </div>
+
   </div>
 </section>
-
 <section class="sec" id="contact">
   <div class="wrap">
     <div class="contact-box rv">
