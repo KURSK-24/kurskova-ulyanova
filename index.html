@@ -8,26 +8,28 @@
 <meta name="description" content="Портфолио маркетингового партнёрства Елены Курсковой и Ольги Ульяновой: контент-маркетинг, короткие ролики, интерактивные лид-магниты, автоворонки и запуски под ключ.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=Golos+Text:wght@400;500;600;700;800&display=swap">
 <style>
 :root{
-  --paper:#f7f4ee;
-  --paper-2:#efeae0;
-  --card:#ffffff;
-  --ink:#141311;
-  --muted:#5c5852;
-  --line:#ded7ca;
-  --dark:#141311;
-  --dark-2:#1e1c19;
-  --dark-line:#2f2b26;
-  --dark-muted:#a9a297;
-  --accent:#c84127;
-  --accent-hover:#a9341d;
-  --accent-soft:#fbeae6;
-  --ok:#1e6b45;
-  --ok-soft:#e6f4ec;
-  --display:"Playfair Display",Georgia,serif;
-  --body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --paper:#FAF6EC;
+  --paper-2:#F1E7D2;
+  --card:#FFFDF8;
+  --ink:#211A12;
+  --muted:#6B5D48;
+  --line:#E1D3B4;
+  --dark:#17110C;
+  --dark-2:#221A13;
+  --dark-line:#3A2E20;
+  --dark-muted:#C9B99F;
+  --accent:#C21F3A;
+  --accent-hover:#8C1329;
+  --accent-soft:#F9E3E7;
+  --gold:#A9803E;
+  --gold-soft:#D9C48F;
+  --ok:#1E6B45;
+  --ok-soft:#E5F3EB;
+  --display:"Unbounded","Golos Text",sans-serif;
+  --body:"Golos Text",-apple-system,BlinkMacSystemFont,sans-serif;
   --ease:cubic-bezier(.22,1,.36,1);
 }
 *{box-sizing:border-box;min-width:0}
@@ -38,25 +40,24 @@ body{
 }
 img{max-width:100%;display:block}
 a{color:inherit}
-h1,h2,h3,h4{margin:0;line-height:1.12;text-wrap:balance}
+h1,h2,h3,h4{margin:0;line-height:1.18;text-wrap:balance}
 p{margin:0;text-wrap:pretty}
 .wrap{max-width:1120px;margin:0 auto;padding:0 max(16px,4vw)}
 
 /* Nav */
 .nav{
   position:sticky;top:0;z-index:20;
-  background:rgba(247,244,238,.92);backdrop-filter:blur(10px);
-  border-bottom:1px solid var(--line);
+  background:rgba(250,246,236,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
 }
 .nav-in{
   max-width:1120px;margin:0 auto;padding:10px max(16px,4vw);
   display:flex;align-items:center;justify-content:space-between;gap:12px;
 }
 .brand{
-  font-weight:800;font-size:13.5px;letter-spacing:.04em;text-transform:uppercase;
+  font-family:var(--display);font-weight:700;font-size:12px;letter-spacing:.04em;text-transform:uppercase;
   white-space:nowrap;text-decoration:none;display:flex;align-items:center;gap:8px;
 }
-.brand i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+.brand i{width:9px;height:9px;border-radius:50%;background:var(--accent);display:inline-block}
 .nav-links{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
 .nav-links::-webkit-scrollbar{display:none}
 .nav-links a{
@@ -65,119 +66,152 @@ p{margin:0;text-wrap:pretty}
 }
 .nav-links a:hover{background:var(--paper-2);color:var(--ink)}
 .btn-print{
-  border:1px solid var(--line);background:var(--card);color:var(--ink);
-  font:700 13px var(--body);padding:8px 13px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--gold-soft);background:var(--card);color:var(--ink);
+  font:700 12.5px var(--body);padding:8px 13px;border-radius:999px;cursor:pointer;
   display:inline-flex;align-items:center;gap:6px;white-space:nowrap;
 }
-.btn-print:hover{border-color:var(--ink)}
+.btn-print:hover{border-color:var(--accent)}
 @media(max-width:720px){.brand span,.btn-print span{display:none}}
 
-/* Hero */
-.hero{padding:clamp(30px,5vw,60px) 0 clamp(34px,5vw,56px);border-bottom:1px solid var(--line)}
+/* Hero Banner (from klienty-s-faceless-bloga design system) */
+.hero{padding:clamp(24px,4vw,44px) 0 clamp(32px,5vw,52px);border-bottom:1px solid var(--line)}
+.hero-banner{
+  background:var(--dark);color:#FAF6EC;border-radius:26px;overflow:hidden;
+  display:grid;grid-template-columns:1.15fr .85fr;align-items:stretch;
+  box-shadow:0 30px 60px -28px rgba(23,17,12,.42);border:1px solid var(--dark-line);
+}
+@media(max-width:860px){.hero-banner{grid-template-columns:1fr}}
+.hero-body{
+  padding:clamp(28px,4vw,48px);display:flex;flex-direction:column;justify-content:center;gap:18px;
+}
 .role-pill{
-  display:inline-flex;align-items:center;gap:8px;
-  background:var(--accent-soft);color:var(--accent);
-  font-weight:800;font-size:12px;letter-spacing:.06em;text-transform:uppercase;
-  padding:7px 14px;border-radius:999px;margin-bottom:18px;
+  align-self:flex-start;display:inline-flex;align-items:center;gap:8px;
+  background:rgba(194,31,58,.2);color:#FFB0BE;border:1px solid rgba(217,196,143,.35);
+  font-family:var(--display);font-weight:700;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;
+  padding:7px 13px;border-radius:999px;
 }
-.role-pill:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
-.hero h1{
-  font-family:var(--display);font-weight:800;
-  font-size:clamp(34px,5vw,58px);letter-spacing:-.01em;margin-bottom:16px;max-width:22ch;
+.hero-body h1{
+  font-family:var(--display);font-weight:800;font-size:clamp(25px,3.4vw,40px);color:#FFFBF3;
 }
-.hero h1 em{font-style:italic;color:var(--accent);font-weight:700}
-.hero-lead{font-size:clamp(16.5px,1.85vw,19.5px);color:var(--muted);max-width:62ch;margin-bottom:24px}
-.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px}
+.hero-body h1 em{font-style:normal;color:var(--gold-soft)}
+.hero-lead{font-size:clamp(15.5px,1.7vw,18px);color:#EFE5D2;opacity:.9;max-width:52ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:8px;
-  text-decoration:none;font:700 15px var(--body);padding:14px 24px;border-radius:12px;cursor:pointer;border:0;
+  text-decoration:none;font:700 14px var(--display);padding:14px 22px;border-radius:12px;cursor:pointer;border:0;
   transition:transform .2s var(--ease),background .2s,box-shadow .2s;
 }
-.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 26px -10px rgba(200,65,39,.65)}
+.btn-primary{background:var(--accent);color:#FAF6EC;box-shadow:0 12px 26px -10px rgba(194,31,58,.7)}
 .btn-primary:hover{background:var(--accent-hover);transform:translateY(-2px)}
-.btn-ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
-.btn-ghost:hover{border-color:var(--ink);transform:translateY(-2px)}
+.btn-ghost-dark{background:rgba(255,255,255,.07);color:#FAF6EC;border:1px solid var(--gold-soft)}
+.btn-ghost-dark:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
 
-/* Team duo */
-.duo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-@media(max-width:760px){.duo-grid{grid-template-columns:1fr}}
-.partner{
-  background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;
-  display:grid;grid-template-columns:92px 1fr;gap:18px;align-items:start;
+.hero-media{position:relative;min-height:360px}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.hero-badge{
+  position:absolute;left:16px;right:16px;bottom:16px;
+  background:rgba(23,17,12,.86);backdrop-filter:blur(8px);
+  border:1px solid var(--gold-soft);border-radius:14px;padding:12px 15px;
 }
-@media(max-width:480px){.partner{grid-template-columns:72px 1fr;gap:14px}}
-.partner-ava{
-  width:92px;height:92px;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--paper-2);
-  display:grid;place-items:center;font-family:var(--display);font-size:28px;font-weight:800;color:var(--accent);
-}
-@media(max-width:480px){.partner-ava{width:72px;height:72px;font-size:22px}}
-.partner-ava img{width:100%;height:100%;object-fit:cover;object-position:center top}
-.partner-role{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--accent);margin-bottom:4px}
-.partner h2{font-family:var(--display);font-size:23px;font-weight:800;margin-bottom:8px}
-.partner p{font-size:14.5px;color:var(--muted);line-height:1.5}
-.partner-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
-.partner-tags span{font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--paper);border:1px solid var(--line)}
+.hero-badge b{display:block;font-family:var(--display);font-size:13px;color:var(--gold-soft)}
+.hero-badge span{display:block;margin-top:4px;font-size:12px;color:#FAF6EC;opacity:.88}
 
-/* Numbers bar */
-.stats-strip{
-  margin-top:26px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;
-}
+/* Stats strip */
+.stats-strip{margin-top:24px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 @media(max-width:860px){.stats-strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:460px){.stats-strip{grid-template-columns:1fr}}
-.stat-box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;display:flex;flex-direction:column;gap:4px}
-.stat-box b{font-family:var(--display);font-size:clamp(28px,3.2vw,36px);font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.05}
+.stat-box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;display:flex;flex-direction:column;gap:5px}
+.stat-box b{font-family:var(--display);font-size:clamp(22px,2.5vw,28px);font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.1}
 .stat-box b span{color:var(--accent)}
 .stat-box small{font-size:13.5px;color:var(--muted);line-height:1.35}
 
 /* Sections */
-.sec{padding:clamp(44px,6vw,76px) 0}
-.sec-dark{background:var(--dark);color:#f4f0e8}
+.sec{padding:clamp(44px,6vw,74px) 0}
+.sec-dark{background:var(--dark);color:#F3E9D6}
 .sec-alt{background:var(--paper-2)}
 .sec-head{display:flex;flex-direction:column;gap:10px;margin-bottom:26px;max-width:780px}
-.eyebrow{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
-.sec-dark .eyebrow{color:#f08873}
-.sec-head h2{font-family:var(--display);font-size:clamp(28px,4vw,42px);font-weight:800}
+.eyebrow{font-family:var(--display);font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.sec-dark .eyebrow{color:var(--gold-soft)}
+.sec-head h2{font-family:var(--display);font-size:clamp(22px,3.2vw,34px);font-weight:800}
 .sec-head p{color:var(--muted);font-size:16.5px}
 .sec-dark .sec-head p{color:var(--dark-muted)}
+
+/* Editorial partner banners (from klienty-s-faceless-bloga) */
+.team-stack{display:flex;flex-direction:column;gap:18px}
+.banner{
+  border-radius:24px;overflow:hidden;display:flex;align-items:stretch;min-height:360px;
+  background:var(--dark);color:#FAF6EC;box-shadow:0 24px 48px -28px rgba(0,0,0,.4);
+}
+.banner.light{background:var(--paper-2);color:var(--ink);border:1px solid var(--line);box-shadow:none}
+.banner.reverse{flex-direction:row-reverse}
+.banner-media{flex:0 0 38%;position:relative;min-height:300px}
+.banner-media img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.banner-body{flex:1 1 62%;display:flex;flex-direction:column;justify-content:center;padding:34px 36px;gap:12px}
+.banner-kicker{font-family:var(--display);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-soft);font-weight:700}
+.banner.light .banner-kicker{color:var(--accent)}
+.banner h3{font-family:var(--display);font-size:clamp(20px,2.4vw,26px);font-weight:800}
+.banner p{font-size:15.5px;line-height:1.58;opacity:.92}
+.banner-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px}
+.banner-tags span{font-size:12px;font-weight:700;padding:5px 11px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid var(--dark-line);color:#FAF6EC}
+.banner.light .banner-tags span{background:var(--card);border-color:var(--gold-soft);color:var(--ink)}
+@media(max-width:780px){
+  .banner,.banner.reverse{flex-direction:column;min-height:auto}
+  .banner-media{flex:0 0 auto;min-height:280px}
+  .banner-body{padding:26px 22px}
+}
+
+/* Problem / Sarafan B&W editorial card */
+.sarafan-box{
+  margin-top:26px;background:var(--card);border:1px solid var(--gold-soft);border-radius:24px;
+  overflow:hidden;display:grid;grid-template-columns:1fr 1.15fr;align-items:center;
+}
+@media(max-width:780px){.sarafan-box{grid-template-columns:1fr}}
+.sarafan-img img{width:100%;height:100%;object-fit:cover;display:block}
+.sarafan-body{padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;gap:12px}
+.sarafan-body h3{font-family:var(--display);font-size:clamp(18px,2.3vw,24px);font-weight:800}
+.sarafan-body p{font-size:15px;color:var(--muted);line-height:1.55}
 
 /* Video showcase */
 .vid-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 @media(max-width:900px){.vid-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.vid-grid{grid-template-columns:1fr 1fr;gap:10px}}
-.vid-card{
-  background:var(--dark-2);border:1px solid var(--dark-line);border-radius:18px;
-  overflow:hidden;display:flex;flex-direction:column;
-}
-.vid-card video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#0e0d0c;display:block}
+.vid-card{background:var(--dark-2);border:1px solid var(--dark-line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.vid-card video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#0e0a07;display:block}
 .vid-card .vid-cap{padding:12px 14px;font-size:12.5px;color:var(--dark-muted);line-height:1.35}
-.vid-card .vid-cap b{display:block;color:#fff;font-size:13.5px;margin-bottom:2px}
+.vid-card .vid-cap b{display:block;color:#FAF6EC;font-size:13.5px;margin-bottom:2px}
 .video-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .vlink{
   display:inline-flex;align-items:center;gap:6px;text-decoration:none;
-  background:rgba(255,255,255,.07);border:1px solid var(--dark-line);color:#fff;
-  padding:10px 16px;border-radius:12px;font-size:13.5px;font-weight:700;
-  transition:border-color .2s,transform .2s;
+  background:rgba(255,255,255,.07);border:1px solid var(--dark-line);color:#FAF6EC;
+  padding:10px 16px;border-radius:12px;font-size:13.5px;font-weight:700;transition:border-color .2s,transform .2s;
 }
-.vlink:hover{border-color:#ff9e8b;transform:translateY(-1px)}
+.vlink:hover{border-color:var(--gold-soft);transform:translateY(-1px)}
+
+.prod-wrap{margin-top:32px;display:flex;flex-direction:column;gap:14px}
+.prod-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media(max-width:860px){.prod-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.prod-grid .shot{border-color:var(--dark-line);background:#120D09}
+.prod-grid .shot figcaption{background:var(--dark-2);color:var(--dark-muted)}
+.prod-grid .shot figcaption b{color:#FAF6EC}
 
 /* Cases */
 .cases-list{display:flex;flex-direction:column;gap:24px}
 .case{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:20px}
 .case-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--line)}
 .case-badges{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
-.badge{font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--paper-2);color:var(--ink)}
-.badge.hi{background:var(--accent-soft);color:var(--accent)}
-.badge.ok{background:var(--ok-soft);color:var(--ok)}
-.case-top h3{font-size:clamp(20px,2.4vw,26px);font-weight:800}
-.case-client{font-size:13.5px;color:var(--muted);margin-top:4px}
+.badge{font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--paper-2);color:var(--ink);border:1px solid var(--line)}
+.badge.hi{background:var(--accent-soft);color:var(--accent);border-color:transparent}
+.badge.ok{background:var(--ok-soft);color:var(--ok);border-color:transparent}
+.case-top h3{font-family:var(--display);font-size:clamp(18px,2.1vw,23px);font-weight:800}
+.case-client{font-size:13.5px;color:var(--muted);margin-top:5px}
 .case-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
-.kpi{background:var(--paper);border-radius:14px;padding:12px 14px}
-.kpi b{display:block;font-size:20px;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.15}
+.kpi{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.kpi b{display:block;font-family:var(--display);font-size:17px;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.2}
 .kpi b.acc{color:var(--accent)}
-.kpi span{display:block;font-size:12.5px;color:var(--muted);margin-top:3px;line-height:1.3}
+.kpi span{display:block;font-size:12.5px;color:var(--muted);margin-top:4px;line-height:1.3}
 
-.conv-box{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px 20px;display:flex;flex-direction:column;gap:12px}
-.conv-box h4{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--accent)}
+.conv-box{background:var(--paper);border:1px solid var(--gold-soft);border-radius:18px;padding:18px 20px;display:flex;flex-direction:column;gap:12px}
+.conv-box h4{font-family:var(--display);font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--accent)}
 .conv-bars{display:flex;flex-direction:column;gap:9px}
 .cbar{display:grid;grid-template-columns:minmax(140px,1.2fr) minmax(80px,1.5fr) auto;gap:12px;align-items:center;font-size:13.5px}
 @media(max-width:600px){.cbar{grid-template-columns:1fr auto}.cbar .track{grid-column:1/-1;grid-row:2}}
@@ -187,20 +221,13 @@ p{margin:0;text-wrap:pretty}
 .fill.ok{background:var(--ok)}
 .cbar b{font-variant-numeric:tabular-nums;white-space:nowrap}
 
-.case-body{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-@media(max-width:780px){.case-body{grid-template-columns:1fr}}
-.case-col{background:var(--paper);border-radius:16px;padding:16px 18px}
-.case-col h4{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);margin-bottom:8px}
-.case-col p,.case-col li{font-size:14.5px;line-height:1.5;color:var(--ink)}
-.case-col ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:5px}
-
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
 .shot{
   margin:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;
   background:var(--paper);cursor:zoom-in;display:flex;flex-direction:column;transition:transform .2s var(--ease),box-shadow .2s;
 }
-.shot:hover{transform:translateY(-2px);box-shadow:0 12px 24px -14px rgba(0,0,0,.28)}
-.shot-img{aspect-ratio:4/5.2;overflow:hidden;background:#e8e3d9}
+.shot:hover{transform:translateY(-2px);box-shadow:0 12px 24px -14px rgba(23,17,12,.3)}
+.shot-img{aspect-ratio:4/5.2;overflow:hidden;background:#e8e0cf}
 .shot-img.wide{aspect-ratio:16/11}
 .shot img{width:100%;height:100%;object-fit:cover;object-position:top center}
 .shot figcaption{padding:10px 12px;font-size:12.5px;color:var(--muted);line-height:1.35;background:var(--card)}
@@ -210,20 +237,20 @@ p{margin:0;text-wrap:pretty}
   display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:700;
   color:var(--accent);text-decoration:none;padding:8px 14px;border-radius:10px;background:var(--accent-soft);
 }
-.ext-link:hover{background:#f7dcd6}
+.ext-link:hover{background:#f3d2d7}
 
 /* Mini cases */
 .mini-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 @media(max-width:780px){.mini-grid{grid-template-columns:1fr}}
 .mini-case{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:14px}
 .mini-head{display:flex;flex-direction:column;gap:6px}
-.mini-head h3{font-size:19.5px;font-weight:800}
+.mini-head h3{font-family:var(--display);font-size:17px;font-weight:800}
 .mini-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 @media(max-width:460px){.mini-metrics{grid-template-columns:1fr 1fr}}
-.mm{background:var(--paper);border-radius:12px;padding:10px 12px}
-.mm b{display:block;font-size:16.5px;font-weight:800;font-variant-numeric:tabular-nums;color:var(--ink)}
+.mm{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.mm b{display:block;font-family:var(--display);font-size:14.5px;font-weight:800;font-variant-numeric:tabular-nums;color:var(--ink)}
 .mm b.acc{color:var(--accent)}
-.mm span{display:block;font-size:11.5px;color:var(--muted);line-height:1.25;margin-top:2px}
+.mm span{display:block;font-size:11.5px;color:var(--muted);line-height:1.25;margin-top:3px}
 .mini-desc{font-size:14.5px;color:var(--ink);line-height:1.5}
 .mini-link{align-self:flex-start;font-size:13.5px;font-weight:700;color:var(--accent);text-decoration:none}
 .mini-link:hover{text-decoration:underline}
@@ -239,48 +266,48 @@ p{margin:0;text-wrap:pretty}
 }
 .demo:hover{border-color:var(--accent);transform:translateY(-3px)}
 .demo-niche{
-  align-self:flex-start;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+  align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
   padding:4px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent);
 }
-.demo h3{font-size:18px;font-weight:800;margin:8px 0 6px}
+.demo h3{font-family:var(--display);font-size:16px;font-weight:800;margin:8px 0 6px}
 .demo p{font-size:13.5px;color:var(--muted);line-height:1.45}
 .demo-link{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:700;color:var(--accent)}
 
-/* Services / Formats */
+/* Services */
 .srv-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 @media(max-width:860px){.srv-grid{grid-template-columns:1fr}}
 .srv{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px}
-.srv-n{font-family:var(--display);font-size:28px;font-weight:800;color:var(--accent);line-height:1}
-.srv h3{font-size:18.5px;font-weight:800}
+.srv-n{font-family:var(--display);font-size:24px;font-weight:800;color:var(--accent);line-height:1}
+.srv h3{font-family:var(--display);font-size:16.5px;font-weight:800}
 .srv p{font-size:14.5px;color:var(--muted);line-height:1.5}
 
 /* Contact */
 .contact-box{
-  background:var(--dark);color:#fff;border-radius:28px;padding:clamp(28px,4vw,48px);
-  display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;
+  background:var(--dark);color:#FAF6EC;border-radius:28px;border:1px solid var(--dark-line);
+  padding:clamp(28px,4vw,48px);display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;
 }
 @media(max-width:780px){.contact-box{grid-template-columns:1fr}}
-.contact-box h2{font-family:var(--display);font-size:clamp(26px,3.8vw,40px);margin-bottom:10px}
+.contact-box h2{font-family:var(--display);font-size:clamp(22px,3.2vw,34px);margin-bottom:10px}
 .contact-box p{color:var(--dark-muted);font-size:16px;max-width:52ch}
 .contact-actions{display:flex;flex-direction:column;gap:10px}
 .contact-pill{
   display:flex;justify-content:space-between;align-items:center;gap:12px;
   background:var(--dark-2);border:1px solid var(--dark-line);border-radius:14px;
-  padding:14px 18px;text-decoration:none;color:#fff;font-weight:700;font-size:15px;transition:border-color .2s,transform .2s;
+  padding:14px 18px;text-decoration:none;color:#FAF6EC;font-weight:700;font-size:15px;transition:border-color .2s,transform .2s;
 }
-.contact-pill:hover{border-color:var(--accent);transform:translateY(-2px)}
+.contact-pill:hover{border-color:var(--gold-soft);transform:translateY(-2px)}
 .contact-pill small{display:block;font-weight:500;font-size:12.5px;color:var(--dark-muted)}
 .foot{padding:26px 0 42px;text-align:center;font-size:13px;color:var(--muted)}
 
 /* Lightbox */
-.lb{position:fixed;inset:0;z-index:100;background:rgba(15,14,12,.88);display:none;align-items:center;justify-content:center;padding:20px}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(17,12,8,.9);display:none;align-items:center;justify-content:center;padding:20px}
 .lb.open{display:flex}
 .lb-in{max-width:920px;width:100%;max-height:92vh;display:flex;flex-direction:column;align-items:center;gap:12px}
 .lb-in img{max-height:80vh;max-width:100%;width:auto;border-radius:14px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
-.lb-cap{color:#f4f0e8;font-size:14px;text-align:center;max-width:64ch}
+.lb-cap{color:#FAF6EC;font-size:14px;text-align:center;max-width:64ch}
 .lb-close{
   position:fixed;top:16px;right:16px;width:44px;height:44px;border-radius:50%;
-  border:1px solid rgba(255,255,255,.25);background:rgba(20,19,17,.8);color:#fff;
+  border:1px solid rgba(255,255,255,.25);background:rgba(23,17,12,.85);color:#fff;
   font-size:22px;cursor:pointer;display:grid;place-items:center;
 }
 .rv{opacity:0;transform:translateY(14px);transition:opacity .55s var(--ease),transform .55s var(--ease)}
@@ -290,11 +317,12 @@ p{margin:0;text-wrap:pretty}
 @media print{
   @page{margin:12mm}
   body{background:#fff;color:#111;font-size:12px;line-height:1.45}
-  .nav,.hero-cta,.btn-print,.lb,.gallery,.vid-grid,.video-links{display:none!important}
+  .nav,.hero-cta,.btn-print,.lb,.gallery,.vid-grid,.video-links,.prod-wrap{display:none!important}
   .sec,.hero{padding:14px 0;border:0}
   .sec-dark{background:#fff;color:#111}
   .sec-dark .sec-head p{color:#444}
-  .case,.mini-case,.partner,.stat-box,.demo,.srv,.contact-box,.conv-box{break-inside:avoid;box-shadow:none;border:1px solid #ddd;background:#fff;color:#111}
+  .case,.mini-case,.banner,.stat-box,.demo,.srv,.contact-box,.conv-box,.hero-banner,.sarafan-box{break-inside:avoid;box-shadow:none;border:1px solid #ddd;background:#fff;color:#111}
+  .hero-body h1,.hero-lead{color:#111}
   .contact-box p,.contact-pill small{color:#444}
   .contact-pill{background:#f7f7f7;color:#111;border:1px solid #ddd}
   .rv{opacity:1!important;transform:none!important}
@@ -307,9 +335,9 @@ p{margin:0;text-wrap:pretty}
   <div class="nav-in">
     <a class="brand" href="#top"><i></i><span>Курскова &amp; Ульянова</span></a>
     <div class="nav-links">
-      <a href="#team">Команда</a>
-      <a href="#video-work">Видео и механики</a>
-      <a href="#cases">Проекты и цифры</a>
+      <a href="#team">О нас</a>
+      <a href="#video-work">Видео и упаковка</a>
+      <a href="#cases">Кейсы и цифры</a>
       <a href="#demos">Лид-магниты</a>
       <a href="#formats">Форматы работы</a>
       <a href="#contact">Обсудить проект</a>
@@ -323,42 +351,23 @@ p{margin:0;text-wrap:pretty}
 
 <header class="hero" id="top">
   <div class="wrap">
-    <div class="role-pill">Агентство и команда запусков · Контент, воронки и продажи</div>
-    <h1>Контент, воронки и запуски для <em>экспертов</em> под ключ</h1>
-    <p class="hero-lead">Мы, Елена Курскова и Ольга Ульянова, помогаем экспертам и онлайн-проектам продавать через блог. Разбираемся, за что аудитория готова платить, собираем продукт и выстраиваем путь от первого ролика или поста до заявки и оплаты.</p>
-    <div class="hero-cta">
-      <a class="btn btn-primary" href="https://t.me/ulyanovaprobiz" target="_blank" rel="noopener">Обсудить проект в Telegram</a>
-      <a class="btn btn-ghost" href="#cases">Смотреть кейсы и цифры</a>
-    </div>
-
-    <div class="duo-grid" id="team">
-      <article class="partner">
-        <div class="partner-ava"><img src="img/elena.jpg" alt="Елена Курскова"></div>
-        <div>
-          <div class="partner-role">Продюсер и архитектор воронок</div>
-          <h2>Елена Курскова</h2>
-          <p>Предприниматель с более чем 20-летним стажем, контент-маркетолог и продюсер. Помогает экспертам создавать продукты, проводить запуски и строить автоматическую систему продаж через блог. С её помощью с нуля стартовали больше 1 000 экспертов.</p>
-          <div class="partner-tags">
-            <span>Запуски до 4,5 млн ₽</span>
-            <span>AI-контент-завод</span>
-            <span>Интерактивные воронки</span>
-          </div>
+    <div class="hero-banner">
+      <div class="hero-body">
+        <div class="role-pill">Агентство и команда запусков · Контент, воронки и продажи</div>
+        <h1>Контент, воронки и запуски для <em>экспертов</em> под ключ</h1>
+        <p class="hero-lead">Мы, Елена Курскова и Ольга Ульянова, помогаем экспертам продавать через блог. Разбираемся, за что клиенты готовы платить, собираем продукт и выстраиваем путь от первого ролика или поста до заявки и оплаты.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="https://t.me/ulyanovaprobiz" target="_blank" rel="noopener">Обсудить проект</a>
+          <a class="btn btn-ghost-dark" href="#cases">Смотреть кейсы и цифры</a>
         </div>
-      </article>
-
-      <article class="partner">
-        <div class="partner-ava">ОУ</div>
-        <div>
-          <div class="partner-role">Маркетолог и руководитель проектов</div>
-          <h2>Ольга Ульянова</h2>
-          <p>Маркетолог, 7 лет в SMM и маркетинге. Больше 3 лет ведёт проекты под ключ. Разрабатывает стратегии, выстраивает регулярный контент и анализирует по цифрам, как публикации приводят к заявкам и продажам. Выводила блоги с нуля до 50 000+ подписчиков за полгода.</p>
-          <div class="partner-tags">
-            <span>Стратегии и аналитика</span>
-            <span>Блоги 0 → 50 000+</span>
-            <span>Ведение под ключ</span>
-          </div>
+      </div>
+      <div class="hero-media">
+        <img src="img/duo-hero.jpg" alt="Елена Курскова и Ольга Ульянова">
+        <div class="hero-badge">
+          <b>Елена Курскова × Ольга Ульянова</b>
+          <span>сооснователи пространства «SREDA системных продаж и запусков»</span>
         </div>
-      </article>
+      </div>
     </div>
 
     <div class="stats-strip rv">
@@ -382,12 +391,60 @@ p{margin:0;text-wrap:pretty}
   </div>
 </header>
 
+<section class="sec" id="team">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Кто мы и почему нам доверяют</div>
+      <h2>Две сильные экспертизы в одной команде</h2>
+    </div>
+
+    <div class="team-stack rv">
+      <article class="banner">
+        <div class="banner-media"><img src="img/elena-suit.jpg" alt="Елена Курскова в чёрном костюме"></div>
+        <div class="banner-body">
+          <span class="banner-kicker">Елена Курскова</span>
+          <h3>Предприниматель, контент-маркетолог, продюсер</h3>
+          <p>Предприниматель с более чем 20-летним стажем, контент-маркетолог и продюсер. Помогает экспертам создавать продукты, проводить запуски и выстраивать систему продаж через блог на базе AI-контент-завода и интерактивных воронок. С её помощью с нуля стартовали больше 1 000 экспертов.</p>
+          <div class="banner-tags">
+            <span>Запуски до 4,5 млн ₽</span>
+            <span>AI-контент-завод</span>
+            <span>Интерактивные воронки</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="banner light reverse">
+        <div class="banner-media"><img src="img/olga-portrait.jpg" alt="Ольга Ульянова в белой рубашке"></div>
+        <div class="banner-body">
+          <span class="banner-kicker">Ольга Ульянова</span>
+          <h3>Маркетолог, стратег и руководитель проектов</h3>
+          <p>7 лет в SMM и маркетинге, больше 3 лет ведёт проекты под ключ. Разрабатывает маркетинговые стратегии, выстраивает регулярный контент и анализирует, как он приводит к заявкам и продажам. Выводила блоги с нуля до 50 000+ подписчиков за полгода.</p>
+          <div class="banner-tags">
+            <span>Стратегия и аналитика</span>
+            <span>Блоги 0 → 50 000+</span>
+            <span>Проекты под ключ</span>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="sarafan-box rv">
+      <div class="sarafan-img"><img src="img/duo-bw.jpg" alt="Сколько стоит ваш сарафан? Елена Курскова и Ольга Ульянова"></div>
+      <div class="sarafan-body">
+        <div class="eyebrow">Почему мы строим именно систему</div>
+        <h3>«Бесплатные» продажи по сарафану обходятся дороже всего</h3>
+        <p>Ожидание случайных рекомендаций, потерянное время и упущенные заявки из-за того, что блог молчит или не ведёт в понятную воронку. Мы забираем на себя сборку продукта, контент-план, короткие ролики, интерактивный лид-магнит и цифры конверсии - чтобы продажи перестали зависеть от удачи.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="sec sec-dark" id="video-work">
   <div class="wrap">
     <div class="sec-head">
       <div class="eyebrow">Как выглядит наша работа</div>
-      <h2>Короткие ролики, прототипы и разборы в действии</h2>
-      <p>Подбираем темы на основе анализа конкурентов, пишем сценарии под голос эксперта (включая ролики без лица в кадре) и заранее продумываем, что человек получит по кодовому слову и куда пойдёт дальше.</p>
+      <h2>Короткие ролики, упаковка продуктов и разборы в действии</h2>
+      <p>Подбираем темы на основе анализа конкурентов, пишем сценарии (включая ролики без лица), упаковываем мини-продукты и заранее продумываем путь человека по кодовому слову.</p>
     </div>
 
     <div class="vid-grid rv">
@@ -413,6 +470,28 @@ p{margin:0;text-wrap:pretty}
       <a class="vlink" href="https://t.me/oohmy_marketing/269" target="_blank" rel="noopener">Смотреть видеоразбор 5 прототипов лид-магнитов →</a>
       <a class="vlink" href="https://t.me/oohmy_marketing/267" target="_blank" rel="noopener">Пример теста для фотографа →</a>
       <a class="vlink" href="https://t.me/oohmy_marketing/264" target="_blank" rel="noopener">Разбор механики: 80 входов в бот за 1 день →</a>
+    </div>
+
+    <div class="prod-wrap rv">
+      <div class="eyebrow">Примеры упаковки мини-продуктов и лендингов клиентов</div>
+      <div class="prod-grid">
+        <figure class="shot" data-cap="Карточка мини-продукта по хорарной астрологии с кнопкой оплаты 990 ₽">
+          <div class="shot-img"><img src="img/prod-horar.jpg" alt="Упаковка продукта Хорар за 990 ₽"></div>
+          <figcaption><b>Мини-продукт 990 ₽</b>Оффер и кнопка оплаты</figcaption>
+        </figure>
+        <figure class="shot" data-cap="Упаковка недельного практического разбора для нумеролога со скидкой 48 часов">
+          <div class="shot-img"><img src="img/prod-numerolog.jpg" alt="Продукт нумеролога"></div>
+          <figcaption><b>Разбор 2 490 ₽</b>Дедлайн 48 часов</figcaption>
+        </figure>
+        <figure class="shot" data-cap="Страница мини-курса «Сам себе астролог» с позиционированием эксперта">
+          <div class="shot-img"><img src="img/prod-astrolog.jpg" alt="Лендинг мини-курса"></div>
+          <figcaption><b>Мини-курс</b>Позиционирование и программа</figcaption>
+        </figure>
+        <figure class="shot" data-cap="Упаковка марафона лёгкости и Telegram-канала для нутрициолога">
+          <div class="shot-img"><img src="img/prod-marafon.jpg" alt="Марафон лёгкости в Telegram"></div>
+          <figcaption><b>Марафон в Telegram</b>Упаковка канала и старт</figcaption>
+        </figure>
+      </div>
     </div>
   </div>
 </section>
@@ -464,9 +543,13 @@ p{margin:0;text-wrap:pretty}
             <div class="shot-img"><img src="img/case1-465k.jpg" alt="465 921 просмотр за 7 секунд"></div>
             <figcaption><b>465 921 за 7 секунд</b>752 комментария в воронку</figcaption>
           </figure>
-          <figure class="shot" data-cap="Профиль вырос до 3 477 подписчиков, закреплённые ролики 323К, 106К, 47,3К">
-            <div class="shot-img"><img src="img/case1-profil.jpg" alt="Профиль 3477 подписчиков"></div>
-            <figcaption><b>3 477 подписчиков</b>Рост без бюджета</figcaption>
+          <figure class="shot" data-cap="Сетка роликов в ленте: 569 тыс., 132 тыс., 94,6 тыс.">
+            <div class="shot-img"><img src="img/case1-grid2.jpg" alt="Сетка роликов"></div>
+            <figcaption><b>Сетка Reels</b>569К, 132К, 94,6К в ленте</figcaption>
+          </figure>
+          <figure class="shot" data-cap="Охваты без единого селфи на другом периоде: 36,6 тыс., 126 тыс. и 85,7 тыс.">
+            <div class="shot-img wide"><img src="img/case1-stories.jpg" alt="Охваты 126К без селфи"></div>
+            <figcaption><b>Без селфи</b>126К и 85,7К охватов</figcaption>
           </figure>
         </div>
 
@@ -532,7 +615,7 @@ p{margin:0;text-wrap:pretty}
 
     <div style="margin-top:32px;margin-bottom:16px">
       <div class="eyebrow">Запуски, Telegram и малые базы</div>
-      <h3 style="font-family:var(--display);font-size:clamp(22px,3vw,30px);margin-top:4px">Ещё 7 проектов с подтверждёнными продажами и цифрами</h3>
+      <h3 style="font-family:var(--display);font-size:clamp(20px,2.6vw,26px);margin-top:4px">Ещё 8 проектов с подтверждёнными продажами и заявками</h3>
     </div>
 
     <div class="mini-grid">
@@ -553,7 +636,7 @@ p{margin:0;text-wrap:pretty}
           <div class="mm"><b class="acc">450 000 ₽</b><span>Бьюти-ниша</span></div>
           <div class="mm"><b>Под ключ</b><span>Вебинар + бесплатник</span></div>
         </div>
-        <p class="mini-desc">Сбор вебинарных воронок и автоворонок через бесплатный лид-магнит под ключ, плюс сопровождение личных продаж.</p>
+        <p class="mini-desc">Сборка вебинарных воронок и автоворонок через бесплатный лид-магнит под ключ, плюс сопровождение личных продаж.</p>
       </article>
 
       <article class="mini-case rv">
@@ -588,25 +671,39 @@ p{margin:0;text-wrap:pretty}
       </article>
 
       <article class="mini-case rv">
-        <div class="mini-head"><div class="case-badges"><span class="badge">Нутрициолог · Telegram</span></div><h3>Рост канала 170 → 278 подписчиков (+63,5%) при бюджете 7 000 ₽</h3></div>
+        <div class="mini-head"><div class="case-badges"><span class="badge">Мультиканальность + калькуляторы</span></div><h3>Нумеролог (&gt;170К ₽ за лето) и поток заявок у юриста</h3></div>
+        <div class="mini-metrics">
+          <div class="mm"><b class="acc">&gt;170 000 ₽</b><span>За лето с нуля (4 канала)</span></div>
+          <div class="mm"><b>2</b><span>Калькулятора разборов</span></div>
+          <div class="mm"><b>Штат</b><span>Юрист нанимает команду</span></div>
+        </div>
+        <p class="mini-desc">Нумерологу с нуля завели 4 площадки (TG, VK, IG, Threads) и 2 калькулятора. Юристу настроили поток заявок в директ, что пришлось расширять штат.</p>
+        <figure class="shot" style="margin-top:4px" data-cap="Живые переписки с заявками в директе у юриста">
+          <div class="shot-img wide"><img src="img/case-yurist-dm.jpg" alt="Переписка с заявками в директе"></div>
+          <figcaption><b>Поток заявок в директе</b>Живые обращения и записи</figcaption>
+        </figure>
+      </article>
+
+      <article class="mini-case rv">
+        <div class="mini-head"><div class="case-badges"><span class="badge">Нутрициолог · Telegram</span></div><h3>Рост канала 170 → 278 подписчиков (+63,5%) и &gt;30 заявок за месяц</h3></div>
         <div class="mini-metrics">
           <div class="mm"><b>170 → 278</b><span>За 7 недель (+63,5%)</span></div>
-          <div class="mm"><b>7 000 ₽</b><span>Бюджет на трафик</span></div>
-          <div class="mm"><b>~65 ₽</b><span>Цена подписчика</span></div>
+          <div class="mm"><b>7 000 ₽</b><span>Бюджет (~65 ₽/подп.)</span></div>
+          <div class="mm"><b class="acc">&gt;30 заявок</b><span>В первый месяц</span></div>
         </div>
         <p class="mini-desc">Разработали авторскую методику, мини-марафон и флагман, переупаковали канал. После анализа откликов вебинара развернули воронку на личные диагностики.</p>
         <a class="mini-link" href="https://t.me/SREDA_PRODAZH/1142" target="_blank" rel="noopener">Смотреть разбор проекта →</a>
       </article>
 
       <article class="mini-case rv">
-        <div class="mini-head"><div class="case-badges"><span class="badge">Йога + Ролики в бота</span></div><h3>7 000+ просмотров с 1-го ролика и 80 человек в бот за первый день</h3></div>
+        <div class="mini-head"><div class="case-badges"><span class="badge">Йога + Астролог без магии + Бот</span></div><h3>7 000+ с 1-го ролика, +50К за 2 нед. и 80 человек в бот за 1 день</h3></div>
         <div class="mini-metrics">
-          <div class="mm"><b>7 000+</b><span>С первого ролика (Йога)</span></div>
-          <div class="mm"><b class="acc">80 человек</b><span>В бот за 1-й день с 1 ролика</span></div>
-          <div class="mm"><b>115 визитов</b><span>В Метрике (повторные заходы)</span></div>
+          <div class="mm"><b>7 000+</b><span>Йога с 1-го ролика / нед.</span></div>
+          <div class="mm"><b class="acc">+50 000 ₽</b><span>За 2 нед. (с нуля, 4 канала)</span></div>
+          <div class="mm"><b class="acc">80 / 115</b><span>Входы в бот / визиты Метрики</span></div>
         </div>
-        <p class="mini-desc">Для эксперта по йоге собрали флагман и мини-продукты 490-2 990 ₽ (продажи в первый месяц). В проекте с интерактивным лид-магнитом один ролик дал 80 входов в бот и 115 визитов в первый день.</p>
-        <a class="mini-link" href="https://kursk-24.github.io/klienty-s-faceless-bloga/" target="_blank" rel="noopener">Открыть кейс →</a>
+        <p class="mini-desc">Для эксперта по йоге собрали линейку 490-2 990 ₽ и флагман (продажи в 1-й месяц). Астрологу без магии завели 4 канала и 2 воронки (+50К за 2 нед.). В проекте с ботом один ролик дал 80 входов и 115 визитов в 1-й день.</p>
+        <a class="mini-link" href="https://kursk-24.github.io/klienty-s-faceless-bloga/" target="_blank" rel="noopener">Открыть статью с кейсами →</a>
       </article>
     </div>
   </div>
@@ -617,7 +714,7 @@ p{margin:0;text-wrap:pretty}
     <div class="sec-head">
       <div class="eyebrow">Интерактивный лид-магнит под ваш продукт</div>
       <h2>Живые тесты и калькуляторы, которые можно потыкать сейчас</h2>
-      <p>Человек отвечает на несколько вопросов или вводит данные и сразу получает персональный результат. Мы подбираем механику под вашу нишу и заранее продумываем шаг к заявке или оплате.</p>
+      <p>Человек отвечает на несколько вопросов или вводит данные и сразу получает персональный результат. Подбираем механику под ваш проект и продумываем шаг к заявке или оплате.</p>
     </div>
 
     <div class="demos-grid rv">
@@ -681,7 +778,7 @@ p{margin:0;text-wrap:pretty}
   <div class="wrap">
     <div class="contact-box rv">
       <div>
-        <div class="eyebrow" style="color:#ff9e8b;margin-bottom:10px">Расскажите о своём проекте</div>
+        <div class="eyebrow" style="color:var(--gold-soft);margin-bottom:10px">Расскажите о своём проекте</div>
         <h2>Хотите больше заявок, запустить продукт или собрать воронку?</h2>
         <p>Пришлите ссылку на блог и напишите в пару строк вашу задачу. Посмотрим, что у вас уже работает и с чего имеет смысл начать.</p>
       </div>
