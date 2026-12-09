@@ -116,14 +116,20 @@ p{margin:0;text-wrap:pretty}
 .hero-badge b{display:block;font-family:var(--display);font-size:13px;color:var(--gold-soft)}
 .hero-badge span{display:block;margin-top:4px;font-size:12px;color:#FAF6EC;opacity:.88}
 
-/* Stats strip */
-.stats-strip{margin-top:24px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-@media(max-width:860px){.stats-strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:460px){.stats-strip{grid-template-columns:1fr}}
-.stat-box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;display:flex;flex-direction:column;gap:5px}
-.stat-box b{font-family:var(--display);font-size:clamp(22px,2.5vw,28px);font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.1}
+/* Stats strip (PROSCALE 6-badge grid with dark accent) */
+.hero-pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.hero-pills .role-pill{margin-bottom:0;background:rgba(194,31,58,.18);color:#FFB0BE;border:1px solid rgba(194,31,58,.32)}
+.stats-strip{margin-top:24px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+@media(max-width:1020px){.stats-strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.stats-strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stat-box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:5px}
+.stat-box.dark{background:var(--dark);color:#FAF6EC;border-color:var(--dark-line)}
+.stat-box.dark small{color:var(--dark-muted)}
+.stat-box.dark b{color:#FAF6EC}
+.stat-box b{font-family:var(--display);font-size:clamp(17px,1.75vw,21px);font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.15;white-space:nowrap}
 .stat-box b span{color:var(--accent)}
-.stat-box small{font-size:13.5px;color:var(--muted);line-height:1.35}
+.stat-box.dark b span{color:var(--gold-soft)}
+.stat-box small{font-size:12.5px;color:var(--muted);line-height:1.35}
 
 /* Sections */
 .sec{padding:clamp(44px,6vw,74px) 0}
@@ -493,9 +499,12 @@ p{margin:0;text-wrap:pretty}
   <div class="wrap">
     <div class="hero-banner">
       <div class="hero-body">
-        <div class="role-pill">Агентство и команда запусков · Контент, воронки и продажи</div>
-        <h1>Контент, воронки и запуски для <em>экспертов</em> под ключ</h1>
-        <p class="hero-lead">Мы, Елена Курскова и Ольга Ульянова, помогаем экспертам и компаниям продавать через блог и воронки. Разбираем аналитику рынка, собираем продуктовую линейку, запускаем контент-завод (ролики, пробный режим Trial Reels, карусели, SEO-статьи, Telegram) и выстраиваем путь от первого касания до оплаты.</p>
+        <div class="hero-pills">
+          <div class="role-pill">Агентство и команда запусков · 6+ лет в SMM</div>
+          <div class="role-pill">Для экспертов и бизнеса · контент, воронки, оплаты</div>
+        </div>
+        <h1><em>+30% к выручке</em> через контент-завод, воронки и запуски</h1>
+        <p class="hero-lead">Мы, Елена Курскова и Ольга Ульянова, помогаем экспертам и компаниям системно продавать через блог. Делаем аудит и аналитику рынка, собираем продуктовую линейку, запускаем контент (Reels, Trial Reels, карусели, Telegram), лендинги и интерактивные воронки до оплаты.</p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="https://t.me/ulyanovaprobiz" target="_blank" rel="noopener">Обсудить проект</a>
           <a class="btn btn-ghost-dark" href="#cases">Смотреть кейсы и цифры</a>
@@ -512,26 +521,34 @@ p{margin:0;text-wrap:pretty}
 
     <div class="stats-strip rv">
       <div class="stat-box">
+        <b>50<span>+</span></b>
+        <small>Проектов и автоворонок только за 1 год</small>
+      </div>
+      <div class="stat-box">
+        <b>17<span>+</span></b>
+        <small>Ниш: от недвижимости и строительства до бьюти и туризма</small>
+      </div>
+      <div class="stat-box">
         <b>4,5 <span>млн ₽</span></b>
         <small>Рекордный запуск за 3 недели и серии запусков от 450К до 1,2 млн ₽</small>
       </div>
       <div class="stat-box">
         <b>1,88 <span>млн</span></b>
-        <small>Просмотров роликов за 30 дней в одном проекте (рост IG 140 → 3 477 без бюджета)</small>
+        <small>Просмотров за 30 дней в проекте (IG 140 → 3 477 без бюджета)</small>
       </div>
       <div class="stat-box">
-        <b>800<span>+</span></b>
-        <small>Входов в воронку с одного ролика и до 538 подписок с одного видео</small>
+        <b>1 000<span>+</span></b>
+        <small>Экспертов стартовали с нуля с нашей поддержкой</small>
       </div>
-      <div class="stat-box">
-        <b>50<span>+</span></b>
-        <small>Проектов и автоворонок за 1 год · более 1 000 экспертов стартовали с нашей поддержкой</small>
+      <div class="stat-box dark">
+        <b>+30<span>%</span></b>
+        <small>Прирост выручки за 3 нед. у риелтора · 800+ входов в воронку с 1 ролика</small>
       </div>
     </div>
 
-    <div class="niche-strip rv">
-      <b>Опыт в 14+ нишах:</b>
-      <span>Недвижимость</span> · <span>Красота и трихология</span> · <span>Коучинг</span> · <span>Астрология</span> · <span>Психология</span> · <span>Нутрициология</span> · <span>Йога и практики</span> · <span>Онлайн-рекрутинг</span> · <span>Юриспруденция</span> · <span>Бухгалтерия</span> · <span>Нумерология</span> · <span>Наставничество</span> · <span>HoReCa</span> · <span>B2B / IT SaaS</span>
+    <div class="niche-strip rv" style="flex-direction:column;align-items:flex-start;gap:8px">
+      <div><b>Кейсы и проекты (17+ ниш):</b> <span>Авторские туры</span> · <span>Недвижимость и риелторы</span> · <span>Строительство</span> · <span>Финансовая аналитика</span> · <span>Юриспруденция и банкротство</span> · <span>Товарка и магазин сувениров</span> · <span>Психология</span> · <span>Коучинг</span> · <span>Энергопрактики</span> · <span>Нутрициология</span> · <span>Йога</span> · <span>Астрология</span> · <span>Нумерология</span> · <span>Бьюти</span> · <span>Онлайн-рекрутинг</span> · <span>B2B / IT SaaS</span></div>
+      <div><b>Актуальные направления сейчас:</b> <span>Кафе и рестораны (HoReCa)</span> · <span>Фитнес-индустрия</span> · <span>Подбор персонала и рекрутинг</span> · <span>Недвижимость</span> · <span>Бьюти-сфера</span></div>
     </div>
   </div>
 </header>
